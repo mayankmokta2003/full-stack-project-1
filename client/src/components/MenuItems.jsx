@@ -16,7 +16,7 @@ const MenuItems = () => {
     <div className="flex-col items-center justify-center  ">
       {/* <h1>feed</h1> */}
 
-      <div className="flex gap-2 cursor-pointer mt-10 ml-4 " onClick={() => navigate("/messages")}>
+      <div className="flex gap-2 cursor-pointer ml-4 mt-10 space-y-6 " onClick={() => navigate("/messages")}>
         <MessagesSquare />
         <p>Messages</p>
       </div>
@@ -33,17 +33,17 @@ const MenuItems = () => {
 
 
 
-      <div className="flex gap-2 cursor-pointer mt-5 ml-4" onClick={() => navigate("/connections")}>
+      <div className="flex gap-2 cursor-pointer ml-4 mt-5 space-y-6" onClick={() => navigate("/connections")}>
         <Users />
         <p>Conections</p>
       </div>
 
-      <div className="flex gap-2 cursor-pointer mt-5 ml-4" onClick={() => navigate("/discover")}>
+      <div className="flex gap-2 cursor-pointer ml-4 mt-5 space-y-6" onClick={() => navigate("/discover")}>
         <SearchIcon />
         <p>Discover</p>
       </div>
 
-      <div className="flex gap-2 cursor-pointer mt-5 ml-4" onClick={() => navigate("/profile")}>
+      <div className="flex gap-2 cursor-pointer ml-4 mt-5 space-y-6" onClick={() => navigate("/profile")}>
         <User />
         <p>Profile</p>
       </div>

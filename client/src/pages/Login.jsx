@@ -27,6 +27,10 @@ const Login = () => {
     <div>
     <SignIn />
     </div>
+
+    <div>
+      
+    </div>
     
     
     </div>

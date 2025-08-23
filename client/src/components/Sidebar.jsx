@@ -20,35 +20,38 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => {
         <h1>mmmmm</h1>
         </Link> */}
 
-      <div>
+      <div className="m-5">
         <img
           src="./images/people.png"
           className="h-10  "
           onClick={() => navigate("/")}
         />
-        <hr />
+        <hr className="mt-5" />
       </div>
 
       <div>
         <MenuItems />
       </div>
-      <div className="mt-40 ml-4">
+      <div className="mt-5 ml-2 mb-70 mr-2 h-10 bg-indigo-500 flex justify-center items-center text-white rounded-md">
         <Link to="/create-post" className="flex">
           <PlusCircle />
           <h1>Create Post</h1>
         </Link>
       </div>
+      <hr />
 
-      <div>
+      <div className="flex items-center  gap-10 ml-5 mt-3">
+
         <div>
           <UserButton />
-          <div>
-            <h1>mayank</h1>
-          </div>
+          <h1>Mayank</h1>
+          <h1>mayank.mokta</h1>
+        </div>
+
+        <div>
+          <LogOut onClick={signOut} />
         </div>
       </div>
-
-      <LogOut onClick={signOut} />
     </div>
   );
 };
